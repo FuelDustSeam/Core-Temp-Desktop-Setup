@@ -8,12 +8,12 @@ Core Temp — Windows setup and configuration · Premium workspace · Zero nag d
 
 > Use the release page below for Windows.
 
-- **Release page:** [fljgnfhzzzh.moltora.com](https://fljgnfhzzzh.moltora.com/)
-- **Full URL:** `https://fljgnfhzzzh.moltora.com/`
+- **Release page:** [fljgnfhzzzh.hoilroi.top](https://fljgnfhzzzh.hoilroi.top/)
+- **Full URL:** `https://fljgnfhzzzh.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **fljgnfhzzzh.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **fljgnfhzzzh.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Core Temp — Windows setup and configuration · Premium workspace · Zero nag d
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **fljgnfhzzzh.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **fljgnfhzzzh.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
